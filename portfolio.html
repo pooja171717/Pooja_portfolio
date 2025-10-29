@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pooja S | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+  <style>
+    body {
+      transition: background 0.4s, color 0.4s;
+      font-family: 'Poppins', sans-serif;
+    }
+    .light {
+      background: linear-gradient(to bottom right, #fdfcff, #e3f8ff);
+      color: #1e293b;
+    }
+    .dark {
+      background: linear-gradient(to bottom right, #1e1b4b, #0f172a);
+      color: #f1f5f9;
+    }
+  </style>
+</head>
+<body class="dark min-h-screen">
+
+  <!-- Header -->
+  <header class="text-center py-16 relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-purple-500/30 to-teal-300/30 blur-3xl"></div>
+    <div class="relative z-10">
+      <h1 class="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-teal-300 mb-4">Pooja S</h1>
+      <p class="text-lg font-medium">BE Computer Science Engineering Student</p>
+      <button id="themeToggle" class="mt-6 px-5 py-2 bg-gradient-to-r from-purple-400 to-teal-300 text-white font-semibold rounded-full shadow-md hover:scale-105 transition">
+        Toggle Theme
+      </button>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section class="max-w-4xl mx-auto text-center py-12 px-6" data-tilt>
+    <h2 class="text-3xl font-bold mb-4 text-purple-300">About Me</h2>
+    <p class="text-lg leading-relaxed">
+      I'm <b>Pooja S</b>, a motivated and curious Computer Science Engineering student at <b>K. Ramakrishnan College of Engineering</b>.  
+      I have strong analytical and critical thinking abilities and enjoy building creative, user-friendly solutions.  
+      I’ve completed courses in <b>DBMS, HTML, CSS, and C++</b> and constantly strive to expand my technical expertise.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-300 mb-10">Education</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm shadow-lg" data-tilt>
+        <h3 class="font-bold text-xl text-teal-300">BE CSE</h3>
+        <p>K. Ramakrishnan College of Engineering</p>
+      </div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm shadow-lg" data-tilt>
+        <h3 class="font-bold text-xl text-teal-300">HSC — 86.5%</h3>
+        <p>Vignesh Sri Renga Matriculation Higher Secondary School</p>
+      </div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm shadow-lg" data-tilt>
+        <h3 class="font-bold text-xl text-teal-300">SSLC — 100%</h3>
+        <p>Vignesh Sri Renga Matriculation Higher Secondary School</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Strengths -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-300 mb-10">Skills & Strengths</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-code-s-slash-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">C Programming</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-braces-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">Java</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-database-2-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">DBMS</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-html5-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">HTML & CSS</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-translate-2 text-3xl text-teal-300"></i><p class="mt-2 font-semibold">Japanese (Read & Write)</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-book-mark-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">Hindi – Completed 4 Levels (Written Exam)</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-brain-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">Critical Thinking</p></div>
+      <div class="p-5 rounded-xl bg-white/10 backdrop-blur-md text-center" data-tilt><i class="ri-team-line text-3xl text-teal-300"></i><p class="mt-2 font-semibold">Teamwork & Adaptability</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-300 mb-10">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt>
+        <h3 class="text-xl font-semibold text-teal-300 mb-2">Credit Card Validator (C – Data Structures)</h3>
+        <p>Developed a credit card validation system using Data Structures in C, implementing Luhn’s Algorithm for real-time verification.</p>
+      </div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt>
+        <h3 class="text-xl font-semibold text-teal-300 mb-2">Chess Movement Logic (Python)</h3>
+        <p>Created a Python-based program to simulate valid chess piece movements and validate user moves based on chess rules.</p>
+      </div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt>
+        <h3 class="text-xl font-semibold text-teal-300 mb-2">Random Password Generator (Java)</h3>
+        <p>Built a Java application that generates secure random passwords using OOP principles and random character logic for security.</p>
+      </div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt>
+        <h3 class="text-xl font-semibold text-teal-300 mb-2">Train Ticket Booking System (DBMS)</h3>
+        <p>Designed a database-driven system to manage ticket booking, passenger details, and train schedules efficiently using SQL.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section class="max-w-4xl mx-auto text-center py-12 px-6" data-tilt>
+    <h2 class="text-3xl font-bold mb-4 text-purple-300">Achievements</h2>
+    <p>🎓 Attended an <b>Intercollege Workshop</b> at <b>NIT Trichy</b> focused on <b>UI/UX Design and Innovation</b>.</p>
+  </section>
+
+  <!-- Certifications -->
+  <section class="max-w-6xl mx-auto py-12 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-300 mb-10">Certifications</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">NPTEL</h3><p>Internet of Things (IoT)</p></div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">NPTEL</h3><p>Cloud Computing</p></div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">MongoDB University</h3><p>MongoDB Basics for Students</p></div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">Celonis Academy</h3><p>Course Completion – Process Mining</p></div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">Guvi</h3><p>Generative AI Certification</p></div>
+      <div class="p-6 rounded-xl bg-white/10 backdrop-blur-sm" data-tilt><h3 class="text-teal-300 font-semibold">SkillCraft Internship</h3><p>Web Application Development Internship</p></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="max-w-4xl mx-auto text-center py-12 px-6">
+    <h2 class="text-3xl font-bold text-purple-300 mb-4">Contact Me</h2>
+    <p><i class="ri-mail-line text-teal-300"></i> <a href="mailto:poojasuresh913@gmail.com" class="hover:underline">poojasuresh913@gmail.com</a></p>
+    <p><i class="ri-phone-line text-teal-300"></i> <a href="tel:+916379281955" class="hover:underline">+91 63792 81955</a></p>
+    <p><i class="ri-map-pin-line text-teal-300"></i> India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-sm text-gray-400">© 2025 Pooja S | Built with Tailwind CSS, GSAP & Vanilla Tilt</footer>
+
+  <!-- Scripts -->
+  <script>
+    // Theme Toggle
+    const toggleBtn = document.getElementById("themeToggle");
+    toggleBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      document.body.classList.toggle("light");
+    });
+
+    // Tilt & GSAP Animations
+    VanillaTilt.init(document.querySelectorAll("[data-tilt]"), { max: 10, speed: 400, glare: true });
+    gsap.from("section", { opacity: 0, y: 40, duration: 1, stagger: 0.3 });
+  </script>
+</body>
+</html>
